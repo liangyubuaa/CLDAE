@@ -21,12 +21,12 @@ Electroencephalogram (EEG)-based emotion recognition systems face a persistent c
 @ARTICLE{11417405,
   author={Cao, Rongqi and He, Jian and Liang, Yu and Hu, Xiyuan and Peng, Tianhao and Wu, Wenjun and Niu, Shuang and Mumtaz, Shahid},
   journal={IEEE Journal of Biomedical and Health Informatics}, 
-  title={CLDAE: A Two Stage EEG-based Emotion Recognition Framework Combining Contrastive Learning and Dual-Attention Encoder}, 
+  title={CLDAE: A Two Stage EEG-Based Emotion Recognition Framework Combining Contrastive Learning and Dual-Attention Encoder}, 
   year={2026},
-  volume={},
-  number={},
-  pages={1-13},
-  keywords={Electroencephalography;Brain modeling;Emotion recognition;Feature extraction;Adaptation models;Contrastive learning;Transformers;Data models;Accuracy;Training;EEG;Emotion Recognition;Contrastive Learning;Data Augmentation;Dual-attention encoder},
+  volume={30},
+  number={9},
+  pages={7523-7535},
+  keywords={Electroencephalography;Brain modeling;Emotion recognition;Feature extraction;Adaptation models;Contrastive learning;Transformers;Data models;Accuracy;Training;EEG;emotion recognition;contrastive learning;data augmentation;dual-attention encoder},
   doi={10.1109/JBHI.2026.3668381}}
 ```
 
