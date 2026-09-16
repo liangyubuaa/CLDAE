@@ -1,6 +1,6 @@
 # CLDAE
 
-This is an implementation of the DBET method, described in the following paper:
+This is an implementation of the CLDAE method, described in the following paper:
 
 **CLDAE: A Two Stage EEG-based Emotion Recognition Framework Combining Contrastive Learning and Dual-Attention Encoder**
 
